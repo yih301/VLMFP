@@ -1,0 +1,5 @@
+model_name_or_path: saves/qwen2_vl-7b/full/sft_3d_2images/checkpoint-21000
+finetuning_type: full
+template: qwen2_vl
+cutoff_len: 8192
+max_new_tokens: 8192

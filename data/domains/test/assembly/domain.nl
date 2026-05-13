@@ -1,0 +1,9 @@
+The robot has six actions: pickup, putdown, reorient_to_upright, reorient_to_horizontal, insert, unstack.
+In the scenario, there is a puzzle consisting of a board and several blocks with different colors on the table. The goal is to assemble the puzzle with the robot arm. The robot arm can pickup, putdown, insert, unstack, or reorient the block. The goal is to assembly the blocks to reach the goal configuration. In the goal configuration, some blocks have dependence to other blocks, that is, to achieve the goal, the blocks should be inserted after the blocks they depend on are inserted.
+
+For pickup: the arm can pickup a block only if the arm is empty. After pickup, the arm is not empty, the arm is holding this block.
+For putdown: the arm can putdown a block only if the arm is holding the block. After putdown, the arm is empty, the arm no longer holds the block.
+For reorient_to_upright, the arm can reorient a block if it is holding the block and the block is not upright. After reorient, the block becomes upright.
+For reorient_to_horizontal, the arm can reorient a block if it is holding the block and the block is upright. After reorient, the block becomes not upright.
+For insert, the arm can insert a block B only if it is holding the block B, the block B is upright, all blocks B depends on are inserted. After insert, the arm is empty, the arm no longer holds the block B, the block B is inserted.
+For unstack, the arm can unstack a block B only if the robot arm is empty, the block B is inserted, and all blocks that depends on the block B is not inserted. After unstack, the arm is holding the block B, the arm is no loner empty, the block B is not inserted.

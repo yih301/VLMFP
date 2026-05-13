@@ -1,0 +1,6 @@
+(define (problem maze)
+    (:domain maze)
+    (:objects )
+    (:init )
+    (:goal (and ))
+)
